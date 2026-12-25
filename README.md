@@ -4,9 +4,9 @@
 
 **I build web interfaces for capturing ideas while they're still fresh.**
 
-[![Followers](https://img.shields.io/github/followers/aftabsheikhraj92-create?style=flat-square&color=00ADB5)](https://github.com/aftabsheikhraj92-create?tab=followers)
-[![Try SANU](https://img.shields.io/badge/SANU-Live_demo-7654D8?style=flat-square)](https://aftabsheikhraj92-create.github.io/sanu-ai-pendant/)
-[![Source](https://img.shields.io/badge/GitHub-Source-21262D?style=flat-square&logo=github)](https://github.com/aftabsheikhraj92-create/sanu-ai-pendant)
+[![Followers](https://img.shields.io/github/followers/AftabSheikh92?style=flat-square&color=00ADB5)](https://github.com/AftabSheikh92?tab=followers)
+[![Try SANU](https://img.shields.io/badge/SANU-Live_demo-7654D8?style=flat-square)](https://aftabsheikh92.github.io/sanu-ai-pendant/)
+[![Source](https://img.shields.io/badge/GitHub-Source-21262D?style=flat-square&logo=github)](https://github.com/AftabSheikh92/sanu-ai-pendant)
 </div>
 
 ---
@@ -21,7 +21,7 @@
 
 | Project | What you can explore | Links |
 | --- | --- | --- |
-| **SANU AI Pendant** | A voice interface, a memory vault for saved thoughts, and a dashboard for reminders and device status. | [Demo](https://aftabsheikhraj92-create.github.io/sanu-ai-pendant/) · [Code](https://github.com/aftabsheikhraj92-create/sanu-ai-pendant) |
+| **SANU AI Pendant** | A voice interface, a memory vault for saved thoughts, and a dashboard for reminders and device status. | [Demo](https://aftabsheikh92.github.io/sanu-ai-pendant/) · [Code](https://github.com/AftabSheikh92/sanu-ai-pendant) |
 
 ### 🛠️ Tech stack
 
@@ -38,8 +38,8 @@
 
 ### 📊 GitHub activity
 
-![Aftab's recent contributions](https://ghchart.rshah.org/00ADB5/aftabsheikhraj92-create)
+![Aftab's recent contributions](https://ghchart.rshah.org/00ADB5/AftabSheikh92)
 
 ### 🤝 Let's connect
 
-Tried SANU? [Open an issue](https://github.com/aftabsheikhraj92-create/sanu-ai-pendant/issues) and tell me what felt natural or where you got stuck.
+Tried SANU? [Open an issue](https://github.com/AftabSheikh92/sanu-ai-pendant/issues) and tell me what felt natural or where you got stuck.
