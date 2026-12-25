@@ -1,5 +1,8 @@
 <div align="center">
 <h1>Hi, I'm Aftab 👋</h1>
+<p>Computer Science &amp; Engineering student at Parul University · AI &amp; Machine Learning</p>
+<p><strong><a href="https://aftabsheikh92.github.io/">Portfolio</a> · <a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf">View CV (PDF)</a> · <a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/">LinkedIn</a></strong></p>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1400&color=00ADB5&center=true&vCenter=true&width=480&lines=Building+SANU+AI+Pendant;Exploring+voice+interfaces;Designing+for+the+web" alt="Building SANU AI Pendant and exploring voice interfaces" />
 
 **I build web interfaces for capturing ideas while they're still fresh.**
@@ -22,6 +25,8 @@
 | Project | What you can explore | Links |
 | --- | --- | --- |
 | **SANU AI Pendant** | A voice interface, a memory vault for saved thoughts, and a dashboard for reminders and device status. | [Demo](https://aftabsheikh92.github.io/sanu-ai-pendant/) · [Code](https://github.com/AftabSheikh92/sanu-ai-pendant) |
+
+[**LeetCode solutions**](https://github.com/AftabSheikh92/leetcode-solutions) · Accepted C++ solutions with a Python import script and a linked problem index.
 
 ### 🛠️ Tech stack
 
