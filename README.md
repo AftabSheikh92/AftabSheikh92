@@ -1,28 +1,39 @@
 <div align="center">
 
   <a href="https://aftabsheikh92.github.io/">
-    <img src="./header.svg" alt="Aftab Sheikh — B.Tech CSE (AI & ML), Parul University · Building SANU" width="100%" />
+    <img src="./header.svg" alt="Aftab Sheikh — B.Tech CSE (AI & ML) · Building SANU" width="100%" />
   </a>
 
   <br />
   <br />
 
-  <a href="https://aftabsheikh92.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf"><b>Resume / CV</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="#credentials--certifications"><b>Certificates</b></a>
+  <a href="https://aftabsheikh92.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf">
+    <img src="https://img.shields.io/badge/Resume_/_CV-0F172A?style=for-the-badge&logo=readthedocs&logoColor=34D399" alt="Resume / CV" />
+  </a>
+  <a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=818CF8" alt="LinkedIn" />
+  </a>
+  <a href="https://aftabsheikh92.github.io/sanu-ai-pendant/">
+    <img src="https://img.shields.io/badge/Try_SANU-0F172A?style=for-the-badge&logo=probot&logoColor=38BDF8" alt="SANU Live Demo" />
+  </a>
+  <a href="#credentials--certifications">
+    <img src="https://img.shields.io/badge/Certificates-0F172A?style=for-the-badge&logo=coursera&logoColor=FBBF24" alt="Certificates" />
+  </a>
 
 </div>
 
----
+<br />
 
 ### Current Focus
 
-I’m building **SANU**, a voice interface that turns a passing thought into a note or reminder. My work focuses on making capture fast and lightweight enough to use without breaking your train of thought.
+I’m building **SANU**, a voice-first interface that turns a passing thought into a structured note or reminder — fast and lightweight enough to use without breaking your train of thought.
 
-- Pursuing **B.Tech in CSE (AI & ML)** at **Parul University** (Diploma in Computer Engineering alumnus)
-- Practicing algorithmic problem solving in **C++** and automating workflows with **Python**
-- Shipping browser tools and web apps with **JavaScript**, **Vercel**, and **GitHub Pages**
+- **AI & ML Engineering** — Pursuing **B.Tech in CSE (AI & ML)** (Diploma in Computer Engineering alumnus)
+- **Algorithms & Automation** — Practicing problem solving in **C++** and automating workflows with **Python**
+- **Web & Browser Tools** — Shipping responsive apps and utilities with **JavaScript**, **Vercel**, and **GitHub Pages**
 
 ---
 
@@ -31,26 +42,48 @@ I’m building **SANU**, a voice interface that turns a passing thought into a n
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p><sub><code>VOICE AI · BROWSER APP</code></sub></p>
       <h4><a href="https://github.com/AftabSheikh92/sanu-ai-pendant">SANU AI Pendant</a></h4>
       <p>A browser companion for voice capture, saved notes, reminders, and device status.</p>
-      <p><code>HTML</code> &nbsp; <code>Voice UI</code> &nbsp;·&nbsp; <a href="https://aftabsheikh92.github.io/sanu-ai-pendant/"><strong>Live demo ↗</strong></a></p>
+      <p>
+        <code>HTML5</code> <code>Voice UI</code>
+        <br />
+        <a href="https://aftabsheikh92.github.io/sanu-ai-pendant/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp;
+        <a href="https://github.com/AftabSheikh92/sanu-ai-pendant"><strong>Source ↗</strong></a>
+      </p>
     </td>
     <td width="50%" valign="top">
+      <p><sub><code>AD INTELLIGENCE · FULL-STACK</code></sub></p>
       <h4><a href="https://github.com/AftabSheikh92/adhunt-india">AdHunt India</a></h4>
       <p>Unified search for Google India listings and active Facebook &amp; Instagram ads, with a Vercel app and SerpApi search service.</p>
-      <p><code>JavaScript</code> &nbsp; <code>Vercel</code> &nbsp; <code>SerpApi</code></p>
+      <p>
+        <code>JavaScript</code> <code>Vercel</code> <code>SerpApi</code>
+        <br />
+        <a href="https://github.com/AftabSheikh92/adhunt-india"><strong>Repository ↗</strong></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p><sub><code>DSA · PROBLEM SOLVING</code></sub></p>
       <h4><a href="https://github.com/AftabSheikh92/leetcode-solutions">LeetCode Solutions</a></h4>
       <p>Accepted C++ solutions organized by difficulty, problem number, and language, paired with a linked problem index and Python importer.</p>
-      <p><code>C++</code> &nbsp; <code>Python</code> &nbsp; <code>Algorithms</code></p>
+      <p>
+        <code>C++</code> <code>Python</code> <code>Algorithms</code>
+        <br />
+        <a href="https://github.com/AftabSheikh92/leetcode-solutions"><strong>Repository ↗</strong></a>
+      </p>
     </td>
     <td width="50%" valign="top">
+      <p><sub><code>PERSONAL SITE · PORTFOLIO</code></sub></p>
       <h4><a href="https://github.com/AftabSheikh92/aftabsheikh92.github.io">Portfolio &amp; CV</a></h4>
       <p>Personal portfolio website and resume showcasing projects, technical background, and academic milestones.</p>
-      <p><code>HTML</code> &nbsp; <code>GitHub Pages</code> &nbsp;·&nbsp; <a href="https://aftabsheikh92.github.io/"><strong>Visit site ↗</strong></a></p>
+      <p>
+        <code>HTML5</code> <code>GitHub Pages</code>
+        <br />
+        <a href="https://aftabsheikh92.github.io/"><strong>Visit site ↗</strong></a> &nbsp;·&nbsp;
+        <a href="https://github.com/AftabSheikh92/aftabsheikh92.github.io"><strong>Source ↗</strong></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -59,14 +92,24 @@ I’m building **SANU**, a voice interface that turns a passing thought into a n
 
 ### Tech Stack
 
-`C++` &nbsp; `Python` &nbsp; `JavaScript` &nbsp; `HTML5` &nbsp; `CSS3` &nbsp; `GitHub Pages` &nbsp; `Vercel`
+<div align="center">
+
+  ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
+  ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=34D399)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FBBF24)
+  ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=F97316)
+  ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=38BDF8)
+  ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=F8FAFC)
+  ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-0F172A?style=for-the-badge&logo=github&logoColor=818CF8)
+
+</div>
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/00ADB5/AftabSheikh92" alt="Recent contributions by Aftab Sheikh" />
+  <img width="100%" src="https://ghchart.rshah.org/38BDF8/AftabSheikh92" alt="Recent contributions by Aftab Sheikh" />
 </div>
 
 ---
