@@ -1,0 +1,144 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aftab Sheikh — B.Tech CSE (AI &amp; ML), Parul University. Building SANU.">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B111B"/>
+    </linearGradient>
+
+    <radialGradient id="glow-right" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(765 118) rotate(90) scale(130 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 40) rotate(25) scale(240 120)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wave-grad" x1="600" y1="120" x2="900" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="56" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#30363D" opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="959" height="239" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .bar {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: wave 1.8s ease-in-out infinite;
+    }
+    .b1 { animation-delay: 0.00s; }
+    .b2 { animation-delay: 0.12s; }
+    .b3 { animation-delay: 0.24s; }
+    .b4 { animation-delay: 0.36s; }
+    .b5 { animation-delay: 0.48s; }
+    .b6 { animation-delay: 0.60s; }
+    .b7 { animation-delay: 0.72s; }
+    .b8 { animation-delay: 0.84s; }
+    .b9 { animation-delay: 0.96s; }
+
+    @keyframes wave {
+      0%, 100% { transform: scaleY(0.55); opacity: 0.68; }
+      50% { transform: scaleY(1.0); opacity: 1.0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar, .pulse-dot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base Surface -->
+    <rect width="960" height="240" fill="url(#bg-grad)"/>
+    <rect width="960" height="240" fill="url(#dot-grid)"/>
+    <rect width="960" height="240" fill="url(#glow-left)"/>
+    <rect width="960" height="240" fill="url(#glow-right)"/>
+
+    <!-- Top Hairline Accent -->
+    <rect x="0" y="0" width="960" height="2" fill="url(#wave-grad)" opacity="0.75"/>
+
+    <!-- Status Pill -->
+    <g transform="translate(56, 40)">
+      <rect width="166" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="16" cy="13" r="4" fill="#34D399" class="pulse-dot"/>
+      <text x="29" y="17" fill="#C9D1D9" font-size="11" font-weight="600" letter-spacing="1.1" class="mono">BUILDING SANU</text>
+    </g>
+
+    <!-- Main Identity -->
+    <text x="56" y="122" fill="#F0F6FC" font-size="50" font-weight="800" letter-spacing="-1.2" class="sans">Aftab Sheikh</text>
+
+    <!-- Accent Underline -->
+    <rect x="56" y="138" width="240" height="2" rx="1" fill="url(#accent-line)"/>
+
+    <!-- Role / Academic Line -->
+    <text x="56" y="168" fill="#94A3B8" font-size="16" font-weight="500" class="sans">
+      B.Tech CSE (AI &amp; ML) · Parul University
+    </text>
+
+    <!-- Focus Line -->
+    <text x="56" y="196" fill="#CBD5E1" font-size="14" font-weight="400" class="sans">
+      Turning passing thoughts into structured notes with voice-first software.
+    </text>
+
+    <!-- Right-side Subtle Ring Frame -->
+    <circle cx="764" cy="112" r="96" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" opacity="0.55"/>
+    <circle cx="764" cy="112" r="68" stroke="#38BDF8" stroke-width="0.8" opacity="0.22"/>
+
+    <!-- Horizontal Signal Baseline -->
+    <line x1="636" y1="112" x2="892" y2="112" stroke="#30363D" stroke-width="1" opacity="0.6"/>
+
+    <!-- SANU Acoustic Signal Wave Bars (Centered around x=764, y=112) -->
+    <g fill="url(#wave-grad)">
+      <rect class="bar b1" x="649" y="98" width="6" height="28" rx="3"/>
+      <rect class="bar b2" x="665" y="88" width="6" height="48" rx="3"/>
+      <rect class="bar b3" x="681" y="72" width="6" height="80" rx="3"/>
+      <rect class="bar b4" x="697" y="82" width="6" height="60" rx="3"/>
+      <rect class="bar b5" x="713" y="60" width="6" height="104" rx="3"/>
+      <rect class="bar b6" x="729" y="74" width="6" height="76" rx="3"/>
+      <rect class="bar b7" x="745" y="48" width="6" height="128" rx="3"/>
+      <rect class="bar b8" x="761" y="38" width="6" height="148" rx="3"/>
+      <rect class="bar b9" x="777" y="54" width="6" height="116" rx="3"/>
+      <rect class="bar b7" x="793" y="76" width="6" height="72" rx="3"/>
+      <rect class="bar b6" x="809" y="62" width="6" height="100" rx="3"/>
+      <rect class="bar b5" x="825" y="80" width="6" height="64" rx="3"/>
+      <rect class="bar b4" x="841" y="68" width="6" height="88" rx="3"/>
+      <rect class="bar b3" x="857" y="86" width="6" height="52" rx="3"/>
+      <rect class="bar b2" x="873" y="98" width="6" height="28" rx="3"/>
+    </g>
+
+    <!-- Handle Tag Bottom Right -->
+    <text x="904" y="210" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="500" letter-spacing="0.4" class="mono">@AftabSheikh92</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="959" height="239" rx="16" stroke="#30363D" stroke-width="1"/>
+</svg>
