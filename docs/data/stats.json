@@ -1,0 +1,253 @@
+{
+  "username": "AftabSheikh92",
+  "name": "Aftab Sheikh",
+  "followers": 1,
+  "following": 3,
+  "public_repos_total": 6,
+  "project_repos": 4,
+  "total_stars": 0,
+  "total_forks": 0,
+  "total_commits": 20,
+  "total_code_bytes": 113581,
+  "latest_push": "2026-12-27",
+  "created_at": "2026-12",
+  "pages_url": "https://AftabSheikh92.github.io/AftabSheikh92/",
+  "languages": [
+    {
+      "name": "JavaScript",
+      "bytes": 51402,
+      "pct": 45.26
+    },
+    {
+      "name": "HTML",
+      "bytes": 40628,
+      "pct": 35.77
+    },
+    {
+      "name": "CSS",
+      "bytes": 16385,
+      "pct": 14.43
+    },
+    {
+      "name": "C++",
+      "bytes": 3028,
+      "pct": 2.67
+    },
+    {
+      "name": "Python",
+      "bytes": 2138,
+      "pct": 1.88
+    }
+  ],
+  "dsa": {
+    "unique_total": 5,
+    "difficulty": {
+      "easy": 5,
+      "medium": 0,
+      "hard": 0,
+      "basic": 0
+    },
+    "sources": {
+      "leetcode-solutions": {
+        "total": 5,
+        "languages": {
+          "C++": 5,
+          "Python": 0,
+          "Java": 0
+        }
+      }
+    },
+    "dsa100_languages": {
+      "C++": 5,
+      "Python": 0,
+      "Java": 0
+    },
+    "dsa100_folders": 5
+  },
+  "platforms": {
+    "leetcode": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "codeforces": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "wakatime": {
+      "configured": false,
+      "status": "UNLINKED",
+      "total_seconds": 0,
+      "languages": []
+    }
+  },
+  "commit_velocity_14d": [
+    {
+      "date": "2026-12-15",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-17",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-18",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-19",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-20",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-21",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-22",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-23",
+      "commits": 1
+    },
+    {
+      "date": "2026-12-24",
+      "commits": 8
+    },
+    {
+      "date": "2026-12-25",
+      "commits": 6
+    },
+    {
+      "date": "2026-12-26",
+      "commits": 12
+    },
+    {
+      "date": "2026-12-27",
+      "commits": 3
+    },
+    {
+      "date": "2026-12-28",
+      "commits": 0
+    }
+  ],
+  "recent_logs": [
+    {
+      "repo": "leetcode-solutions",
+      "sha": "3ad2d7a",
+      "date": "2026-12-27",
+      "message": "Add Medium problems section to README",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/3ad2d7ab0bb9708827828ebc88380f656a1a2b21"
+    },
+    {
+      "repo": "leetcode-solutions",
+      "sha": "43e2898",
+      "date": "2026-12-27",
+      "message": "Add Reverse integer solution.",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/43e2898bd03ef0dbe158b00aa037ac448d3dec82"
+    },
+    {
+      "repo": "adhunt-india",
+      "sha": "0639163",
+      "date": "2026-12-26",
+      "message": "Create SECURITY.md for security policy",
+      "url": "https://github.com/AftabSheikh92/adhunt-india/commit/0639163e04893b4bf357b2770765202ae0bc6c4d"
+    },
+    {
+      "repo": "adhunt-india",
+      "sha": "28fbdd7",
+      "date": "2026-12-26",
+      "message": "Include the SerpApi search worker, database schema, local preview and tests",
+      "url": "https://github.com/AftabSheikh92/adhunt-india/commit/28fbdd738fd22490374cd90cf0201e7df7b9ac36"
+    },
+    {
+      "repo": "claude-code-templates",
+      "sha": "cb08c02",
+      "date": "2026-12-26",
+      "message": "chore: Update components and trending data",
+      "url": "https://github.com/AftabSheikh92/claude-code-templates/commit/cb08c023d4c199525594e5953866ed242fe9a165"
+    },
+    {
+      "repo": "sanu-ai-pendant",
+      "sha": "19be88c",
+      "date": "2026-12-25",
+      "message": "Delete CNAME",
+      "url": "https://github.com/AftabSheikh92/sanu-ai-pendant/commit/19be88c448d2299d2d36cd9c0fe02432405c01da"
+    },
+    {
+      "repo": "sanu-ai-pendant",
+      "sha": "9f8c822",
+      "date": "2026-12-25",
+      "message": "Create CNAME",
+      "url": "https://github.com/AftabSheikh92/sanu-ai-pendant/commit/9f8c8228450c4aa7347660fb3774a96dcc51f532"
+    },
+    {
+      "repo": "aftabsheikh92.github.io",
+      "sha": "e13241c",
+      "date": "2026-12-25",
+      "message": "Publish Aftab Sheikh\u2019s project portfolio and CV",
+      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e13241c2d0add285bf695fc39ba34b24a64a7808"
+    }
+  ],
+  "interactions": {
+    "telemetry_pings": 0,
+    "last_ping_at": "",
+    "last_ping_by": "",
+    "guestbook": []
+  },
+  "repositories": [
+    {
+      "name": "leetcode-solutions",
+      "description": "My accepted LeetCode solutions, organized by difficulty, problem number and language",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions",
+      "primary_language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "commits": 10,
+      "size_kb": 13,
+      "pushed_at": "2026-12-27"
+    },
+    {
+      "name": "adhunt-india",
+      "description": "Search Google India listings and active Facebook and Instagram ads in one place. Includes the Vercel app and SerpApi search service.",
+      "url": "https://github.com/AftabSheikh92/adhunt-india",
+      "primary_language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "commits": 6,
+      "size_kb": 43,
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "sanu-ai-pendant",
+      "description": "",
+      "url": "https://github.com/AftabSheikh92/sanu-ai-pendant",
+      "primary_language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "commits": 3,
+      "size_kb": 10,
+      "pushed_at": "2026-12-25"
+    },
+    {
+      "name": "aftabsheikh92.github.io",
+      "description": "Aftab Sheikh | Portfolio and CV",
+      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io",
+      "primary_language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "size_kb": 1902,
+      "pushed_at": "2026-12-25"
+    }
+  ]
+}
