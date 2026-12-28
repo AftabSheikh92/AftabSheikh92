@@ -66,9 +66,18 @@
   },
   "platforms": {
     "leetcode": {
-      "configured": false,
-      "handle": "",
-      "status": "UNLINKED"
+      "configured": true,
+      "handle": "Aftab92",
+      "status": "LIVE",
+      "total_solved": 6,
+      "easy": 5,
+      "medium": 1,
+      "hard": 0,
+      "streak": 4,
+      "active_days": 6,
+      "ranking": 5000001,
+      "contest_rating": null,
+      "contest_attended": 0
     },
     "codeforces": {
       "configured": false,
