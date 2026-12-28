@@ -1,8 +1,8 @@
 {
   "username": "AftabSheikh92",
   "name": "Aftab Sheikh",
-  "followers": 1,
-  "following": 3,
+  "followers": 2,
+  "following": 5,
   "public_repos_total": 6,
   "project_repos": 4,
   "total_stars": 0,
@@ -84,10 +84,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-14",
-      "commits": 0
-    },
-    {
       "date": "2026-12-15",
       "commits": 0
     },
@@ -138,6 +134,10 @@
     {
       "date": "2026-12-27",
       "commits": 3
+    },
+    {
+      "date": "2026-12-28",
+      "commits": 0
     }
   ],
   "recent_logs": [
