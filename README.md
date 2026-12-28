@@ -388,7 +388,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [PR template](./.github/PULL_RE
 <a href="https://github.com/AftabSheikh92?tab=repositories"><img src="https://img.shields.io/badge/Repos-4-111c2c?style=flat&labelColor=111c2c&color=204861" alt="Public Repositories" /></a>
 <a href="https://github.com/AftabSheikh92/AftabSheikh92/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/AftabSheikh92/AftabSheikh92/ci.yml?style=flat&label=Build&labelColor=111c2c&color=204861" alt="CI Status" /></a>
 <a href="https://github.com/AftabSheikh92/AftabSheikh92/commits/main"><img src="https://img.shields.io/github/last-commit/AftabSheikh92/AftabSheikh92?style=flat&label=Updated&labelColor=111c2c&color=204861" alt="Last Sync" /></a>
-<a href="./License"><img src="https://img.shields.io/badge/License-MIT-111c2c?style=flat&labelColor=111c2c&color=204861" alt="MIT License" /></a>
+<a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-111c2c?style=flat&labelColor=111c2c&color=204861" alt="MIT License" /></a>
 <a href="https://github.com/AftabSheikh92"><img src="https://komarev.com/ghpvc/?username=AftabSheikh92&style=flat&label=Views&color=204861&abbreviated=true" alt="Profile Views" /></a>
 
   <br />
