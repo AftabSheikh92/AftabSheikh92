@@ -3,7 +3,12 @@ name: Update Profile Stats & SVGs
 on:
   schedule:
     - cron: "0 6 * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      leetcode_only:
+        type: boolean
+        default: false
   push:
     branches:
       - main
@@ -12,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: stats-update
@@ -36,10 +42,16 @@ jobs:
           CODEFORCES_HANDLE: ${{ vars.CODEFORCES_HANDLE }}
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
         run: |
-          python3 scripts/update_readme.py
+          if [[ "${{ github.event.schedule == '7,22,37,52 * * * *' || inputs.leetcode_only }}" == "true" ]]; then
+            python3 scripts/update_readme.py --leetcode-only
+          else
+            python3 scripts/update_readme.py
+          fi
           python3 scripts/update_readme.py --validate-only
 
       - name: Commit and push only if changes exist
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- assets/ data/stats.json docs/data/stats.json README.md; then
             echo "No telemetry changes detected — skipping commit."
@@ -50,3 +62,4 @@ jobs:
           git add assets/ data/stats.json docs/data/stats.json README.md
           git commit -m "chore(stats): refresh dashboard telemetry and SVGs [skip ci]"
           git push
+          gh workflow run pages.yml --ref main

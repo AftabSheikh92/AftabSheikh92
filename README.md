@@ -264,6 +264,8 @@ flowchart LR
 </picture>
 </a>
 
+[LeetCode @Aftab92](https://leetcode.com/u/Aftab92/) · Checked every 15 minutes
+
 **Browse solutions** · [Easy](https://github.com/AftabSheikh92/leetcode-solutions#easy) · [Medium](https://github.com/AftabSheikh92/leetcode-solutions#medium) · [All solutions](https://github.com/AftabSheikh92/leetcode-solutions)
 
 <picture>

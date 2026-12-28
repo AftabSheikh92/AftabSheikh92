@@ -234,7 +234,7 @@ def fetch_leetcode_profile(username: str) -> dict[str, Any]:
     """
     payload = json.dumps({"query": query, "variables": {"username": handle}}).encode("utf-8")
     req = urllib.request.Request(
-        "https://leetcode.com/graphql",
+        "https://leetcode.com/graphql/",
         data=payload,
         headers={
             "Content-Type": "application/json",
@@ -255,6 +255,8 @@ def fetch_leetcode_profile(username: str) -> dict[str, Any]:
             for row in (mu.get("submitStats") or {}).get("acSubmissionNum", [])
             if "difficulty" in row and "count" in row
         }
+        if ac_map.get("all") != sum(ac_map[k] for k in ("easy", "medium", "hard")):
+            raise ValueError("Incomplete LeetCode counts")
         cal = mu.get("userCalendar") or {}
         contest = (body.get("data") or {}).get("userContestRanking") or {}
         return {
@@ -514,6 +516,12 @@ def collect_stats(prev: dict[str, Any]) -> dict[str, Any]:
         "codeforces": fetch_codeforces_profile(cf_user) if cf_user else prev.get("platforms", {}).get("codeforces", {"configured": False, "handle": "", "status": "UNLINKED"}),
         "wakatime": fetch_wakatime_summary(waka_key) if waka_key else prev.get("platforms", {}).get("wakatime", {"configured": False, "status": "UNLINKED", "total_seconds": 0, "languages": []}),
     }
+
+    if lc_user and not platforms["leetcode"].get("configured"):
+        cached = prev.get("platforms", {}).get("leetcode", {})
+        if cached.get("configured") and cached["handle"].lower() == lc_user.lower():
+            print("::warning::Keeping last verified LeetCode counts")
+            platforms["leetcode"] = cached
 
     interactions = prev.get("interactions") or default_interactions()
     if not isinstance(interactions.get("guestbook"), list):
@@ -1216,6 +1224,7 @@ def validate_all() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Autonomous GitHub profile telemetry & SVG dashboard generator.")
+    parser.add_argument("--leetcode-only", action="store_true")
     parser.add_argument("--offline", action="store_true", help="Regenerate SVGs and README using cached data/stats.json.")
     parser.add_argument("--validate-only", action="store_true", help="Validate SVGs, JSON mirrors, and docs/index.html.")
     args = parser.parse_args()
@@ -1225,20 +1234,28 @@ def main() -> None:
         return
 
     prev = ensure_defaults(load_cached_stats())
-    if args.offline:
-        if not prev:
-            raise SystemExit("ERROR: --offline requested but data/stats.json does not exist.")
+    if args.leetcode_only:
+        stats = prev
+        profile = fetch_leetcode_profile(os.environ["LEETCODE_USERNAME"])
+        if not profile.get("configured"):
+            raise SystemExit("LeetCode refresh failed: " + profile["status"])
+        old = stats["platforms"].get("leetcode", {})
+        if all(old.get(k) == profile[k] for k in ("handle", "easy", "medium", "hard", "streak")) and old.get("configured"):
+            return
+        stats["platforms"]["leetcode"] = profile
+    elif args.offline:
         stats = prev
     else:
-        try:
-            stats = ensure_defaults(collect_stats(prev))
-            DATA_DIR.mkdir(parents=True, exist_ok=True)
-            STATS_PATH.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
-        except Exception as exc:
-            print(f"WARNING: Live API fetch failed ({exc}); using cached data/stats.json.", file=sys.stderr)
-            if not prev:
-                raise
-            stats = prev
+        stats = ensure_defaults(collect_stats(prev))
+
+    lc = stats["platforms"].get("leetcode", {})
+    if lc.get("configured"):
+        stats["dsa"]["unique_total"] = lc["total_solved"]
+        stats["dsa"]["difficulty"] = {k: lc[k] for k in ("easy", "medium", "hard")}
+        stats["dsa"]["difficulty"]["basic"] = 0
+    if not args.offline:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        STATS_PATH.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
 
     mirror_docs_stats(stats)
     written = generate_assets(stats)
