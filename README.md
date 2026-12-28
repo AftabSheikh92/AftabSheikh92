@@ -232,7 +232,14 @@ flowchart LR
 
 [LeetCode @Aftab92](https://leetcode.com/u/Aftab92/) · Checked every 15 minutes
 
-**Browse solutions** · [Easy](https://github.com/AftabSheikh92/leetcode-solutions#easy) · [Medium](https://github.com/AftabSheikh92/leetcode-solutions#medium) · [All solutions](https://github.com/AftabSheikh92/leetcode-solutions)
+**Browse solutions** · [Easy](https://github.com/AftabSheikh92/leetcode-solutions#easy) · [Medium](https://github.com/AftabSheikh92/leetcode-solutions#medium) · [Hard](https://github.com/AftabSheikh92/leetcode-solutions#hard) · [All solutions](https://github.com/AftabSheikh92/leetcode-solutions)
+
+<details>
+<summary>How the counts and solutions update</summary>
+
+The chart counts each solved problem once. The repository keeps the latest accepted solution for each language, so a single problem can have several code files. Code uploads run separately from the chart refresh, so a new solve may appear here before its code reaches GitHub.
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
