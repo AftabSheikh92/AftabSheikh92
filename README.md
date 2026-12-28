@@ -222,11 +222,11 @@ flowchart LR
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-27`):** `4` project repositories · `20` total commits · `113.6 KB` across `5` languages · `5` unique DSA problems (`5` Easy / `0` Medium / `0` Hard / `0` CF Basic)
+> **Verified Snapshot (`2026-12-28`):** `4` project repositories · `22` total commits · `113.6 KB` across `5` languages · `6` unique DSA problems (`5` Easy / `1` Medium / `0` Hard / `0` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `C++` | 10 | 0 | 0 | `2026-12-27` |
+| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `C++` | 12 | 0 | 0 | `2026-12-28` |
 | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | `JavaScript` | 6 | 0 | 0 | `2026-12-26` |
 | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | `HTML` | 3 | 0 | 0 | `2026-12-25` |
 | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | `HTML` | 1 | 0 | 0 | `2026-12-25` |
@@ -275,8 +275,8 @@ flowchart LR
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
 | :---: | :--- | :---: | :--- |
-| `2026-12-27` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`3ad2d7a`](https://github.com/AftabSheikh92/leetcode-solutions/commit/3ad2d7ab0bb9708827828ebc88380f656a1a2b21) | Add Medium problems section to README |
-| `2026-12-27` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`43e2898`](https://github.com/AftabSheikh92/leetcode-solutions/commit/43e2898bd03ef0dbe158b00aa037ac448d3dec82) | Add Reverse integer solution. |
+| `2026-12-28` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`f47562e`](https://github.com/AftabSheikh92/leetcode-solutions/commit/f47562eaf221676c6ab3422a95ee6eec09816659) | Merge pull request #1 from AftabSheikh92/fix/reverse-integer-index |
+| `2026-12-28` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`d70728a`](https://github.com/AftabSheikh92/leetcode-solutions/commit/d70728a65d8b8c5acb9ac864ffb5b43f2689d519) | Preserve manually added Reverse Integer in solution index |
 | `2026-12-26` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`0639163`](https://github.com/AftabSheikh92/adhunt-india/commit/0639163e04893b4bf357b2770765202ae0bc6c4d) | Create SECURITY.md for security policy |
 | `2026-12-26` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`28fbdd7`](https://github.com/AftabSheikh92/adhunt-india/commit/28fbdd738fd22490374cd90cf0201e7df7b9ac36) | Include the SerpApi search worker, database schema, local preview and tests |
 | `2026-12-26` | [`claude-code-templates`](https://github.com/AftabSheikh92/claude-code-templates) | [`cb08c02`](https://github.com/AftabSheikh92/claude-code-templates/commit/cb08c023d4c199525594e5953866ed242fe9a165) | chore: Update components and trending data |

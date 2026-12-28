@@ -7,9 +7,9 @@
   "project_repos": 4,
   "total_stars": 0,
   "total_forks": 0,
-  "total_commits": 20,
+  "total_commits": 22,
   "total_code_bytes": 113581,
-  "latest_push": "2026-12-27",
+  "latest_push": "2026-12-28",
   "created_at": "2026-12",
   "pages_url": "https://AftabSheikh92.github.io/AftabSheikh92/",
   "languages": [
@@ -40,29 +40,29 @@
     }
   ],
   "dsa": {
-    "unique_total": 5,
+    "unique_total": 6,
     "difficulty": {
       "easy": 5,
-      "medium": 0,
+      "medium": 1,
       "hard": 0,
       "basic": 0
     },
     "sources": {
       "leetcode-solutions": {
-        "total": 5,
+        "total": 6,
         "languages": {
-          "C++": 5,
+          "C++": 6,
           "Python": 0,
           "Java": 0
         }
       }
     },
     "dsa100_languages": {
-      "C++": 5,
+      "C++": 6,
       "Python": 0,
       "Java": 0
     },
-    "dsa100_folders": 5
+    "dsa100_folders": 6
   },
   "platforms": {
     "leetcode": {
@@ -125,7 +125,7 @@
     },
     {
       "date": "2026-12-25",
-      "commits": 6
+      "commits": 4
     },
     {
       "date": "2026-12-26",
@@ -137,23 +137,23 @@
     },
     {
       "date": "2026-12-28",
-      "commits": 0
+      "commits": 2
     }
   ],
   "recent_logs": [
     {
       "repo": "leetcode-solutions",
-      "sha": "3ad2d7a",
-      "date": "2026-12-27",
-      "message": "Add Medium problems section to README",
-      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/3ad2d7ab0bb9708827828ebc88380f656a1a2b21"
+      "sha": "f47562e",
+      "date": "2026-12-28",
+      "message": "Merge pull request #1 from AftabSheikh92/fix/reverse-integer-index",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/f47562eaf221676c6ab3422a95ee6eec09816659"
     },
     {
       "repo": "leetcode-solutions",
-      "sha": "43e2898",
-      "date": "2026-12-27",
-      "message": "Add Reverse integer solution.",
-      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/43e2898bd03ef0dbe158b00aa037ac448d3dec82"
+      "sha": "d70728a",
+      "date": "2026-12-28",
+      "message": "Preserve manually added Reverse Integer in solution index",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/d70728a65d8b8c5acb9ac864ffb5b43f2689d519"
     },
     {
       "repo": "adhunt-india",
@@ -218,9 +218,9 @@
       "primary_language": "C++",
       "stars": 0,
       "forks": 0,
-      "commits": 10,
-      "size_kb": 13,
-      "pushed_at": "2026-12-27"
+      "commits": 12,
+      "size_kb": 14,
+      "pushed_at": "2026-12-28"
     },
     {
       "name": "adhunt-india",
