@@ -565,6 +565,7 @@ def ensure_defaults(stats: dict[str, Any]) -> dict[str, Any]:
 
 
 def build_banner_svg(stats: dict[str, Any], theme: str) -> str:
+    portrait = base64.b64encode((ASSETS_DIR / "portrait.jpg").read_bytes()).decode("ascii")
     p = PALETTES[theme]
     pings = int((stats.get("interactions") or {}).get("telemetry_pings", 0))
     chips = [
@@ -629,21 +630,20 @@ def build_banner_svg(stats: dict[str, Any], theme: str) -> str:
     <rect width="1200" height="310" fill="url(#glow-l-{theme})"/>
     <rect width="1200" height="310" fill="url(#glow-r-{theme})"/>
 
-    <g transform="translate(1042, 162)" opacity="0.62">
-      <circle r="92" fill="none" stroke="{p['blue']}" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="4 8">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="66" fill="none" stroke="{p['violet']}" stroke-width="0.9" stroke-opacity="0.38" stroke-dasharray="2 10">
+    <g transform="translate(1042, 162)">
+      <clipPath id="portrait-{theme}"><circle r="68"/></clipPath>
+      <g clip-path="url(#portrait-{theme})">
+        <image xmlns:xlink="http://www.w3.org/1999/xlink" x="-102" y="-68" width="258" height="344" xlink:href="data:image/jpeg;base64,{portrait}"/>
+      </g>
+      <circle r="68" fill="none" stroke="{p['cyan']}" stroke-width="1.6"/>
+      <circle r="75" fill="none" stroke="{p['violet']}" stroke-opacity="0.75" stroke-width="1.5" stroke-dasharray="2 8">
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="{p['cyan']}" stroke-width="1.1" opacity="0.65">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
-      </polygon>
-      <line x1="-104" y1="0" x2="104" y2="0" stroke="{p['grid']}" stroke-width="0.8"/>
-      <line x1="0" y1="-104" x2="0" y2="104" stroke="{p['grid']}" stroke-width="0.8"/>
-      <circle r="4" fill="{p['cyan']}">
-        <animate attributeName="r" values="3;5.5;3" dur="2.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+      <circle r="85" fill="none" stroke="{p['cyan']}" stroke-width="2" stroke-dasharray="65 15 7 180" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="92" fill="none" stroke="{p['blue']}" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
       </circle>
       <text x="0" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="{p['text_muted']}">TELEMETRY LOCK</text>
     </g>
