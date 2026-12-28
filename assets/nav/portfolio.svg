@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 54" width="216" height="54">
+  <title>Portfolio</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#121e31"/><stop offset="1" stop-color="#0c1523"/></linearGradient></defs>
+  <rect x="4" y="4" width="208" height="46" rx="11" fill="url(#bg)" stroke="#31445c"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path transform="translate(19 17) scale(.83)" stroke="#76cfff" stroke-width="1.9" d="M2 7h20v13H2ZM8 7V4h8v3M2 11q10 5 20 0M12 13v3"/>
+    <path d="M186 31l9-9m-8 0h8v8" stroke="#91a9bf" stroke-width="1.5"/>
+  </g>
+  <text x="50" y="32.5" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="600" fill="#f1f6ff">Portfolio</text>
+</svg>

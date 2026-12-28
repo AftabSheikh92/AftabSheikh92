@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 54" width="216" height="54">
+  <title>3D Dashboard</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#103648"/><stop offset="1" stop-color="#0c1523"/></linearGradient></defs>
+  <rect x="4" y="4" width="208" height="46" rx="11" fill="url(#bg)" stroke="#309ab7"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path transform="translate(19 17) scale(.83)" stroke="#63e3fa" stroke-width="1.9" d="M12 2 22 7.5v9L12 22 2 16.5v-9Z M2 7.5 12 13l10-5.5M12 13v9"/>
+    <path d="M186 31l9-9m-8 0h8v8" stroke="#91a9bf" stroke-width="1.5"/>
+  </g>
+  <text x="50" y="32.5" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="600" fill="#f1f6ff">3D Dashboard</text>
+</svg>

@@ -20,48 +20,13 @@
 
 <br />
 
-<!-- PRIMARY CTA ACTION BAR -->
-<a href="https://aftabsheikh92.github.io/AftabSheikh92/">
-  <img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_3D_HUD_%E2%86%97-0D1117?style=for-the-badge&logo=three.js&logoColor=22D3EE&labelColor=09090B&color=0891B2" alt="Launch Interactive 3D HUD" />
-</a>
-<a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=telemetry_ping.md">
-  <img src="https://img.shields.io/badge/RUN_TELEMETRY_PING-0D1117?style=for-the-badge&logo=githubactions&logoColor=38BDF8&labelColor=09090B&color=38BDF8" alt="Run Telemetry Ping" />
-</a>
-<a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=guestbook_sign.md">
-  <img src="https://img.shields.io/badge/SIGN_GUESTBOOK-0D1117?style=for-the-badge&logo=gnubash&logoColor=818CF8&labelColor=09090B&color=818CF8" alt="Sign Guestbook" />
-</a>
-<a href="https://aftabsheikh92.github.io/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=09090B&color=38BDF8" alt="Portfolio" />
-</a>
-<a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf">
-  <img src="https://img.shields.io/badge/RESUME_/_CV-0D1117?style=for-the-badge&logo=readthedocs&logoColor=34D399&labelColor=09090B&color=34D399" alt="Resume / CV" />
-</a>
-<a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=818CF8&labelColor=09090B&color=818CF8" alt="LinkedIn" />
-</a>
+<!-- Profile links -->
+<a href="https://aftabsheikh92.github.io/AftabSheikh92/"><img src="./assets/nav/hud.svg" width="32%" alt="3D Dashboard" /></a><a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=telemetry_ping.md"><img src="./assets/nav/ping.svg" width="32%" alt="Send ping" /></a><a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=guestbook_sign.md"><img src="./assets/nav/guest.svg" width="32%" alt="Guestbook" /></a><br />
+<a href="https://aftabsheikh92.github.io/"><img src="./assets/nav/portfolio.svg" width="32%" alt="Portfolio" /></a><a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf"><img src="./assets/nav/cv.svg" width="32%" alt="Résumé" /></a><a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/"><img src="./assets/nav/linkedin.svg" width="32%" alt="LinkedIn" /></a>
 
-<br />
+<details>
+<summary>Explore this profile</summary>
 
-<!-- TELEMETRY BADGES -->
-<a href="https://github.com/AftabSheikh92?tab=repositories">
-  <img src="https://img.shields.io/badge/PUBLIC_REPOS-4_PROJECTS-09090B?style=flat-square&labelColor=0D1117&color=38BDF8" alt="Public Repositories" />
-</a>
-<a href="https://github.com/AftabSheikh92/AftabSheikh92/actions/workflows/ci.yml">
-  <img src="https://img.shields.io/github/actions/workflow/status/AftabSheikh92/AftabSheikh92/ci.yml?style=flat-square&label=CI_STATUS&labelColor=0D1117&color=818CF8" alt="CI Status" />
-</a>
-<a href="https://github.com/AftabSheikh92/AftabSheikh92/commits/main">
-  <img src="https://img.shields.io/github/last-commit/AftabSheikh92/AftabSheikh92?style=flat-square&label=LAST_SYNC&labelColor=0D1117&color=22D3EE" alt="Last Sync" />
-</a>
-<a href="./LICENSE">
-  <img src="https://img.shields.io/badge/LICENSE-MIT-09090B?style=flat-square&labelColor=0D1117&color=38BDF8" alt="MIT License" />
-</a>
-<a href="https://github.com/AftabSheikh92">
-  <img src="https://komarev.com/ghpvc/?username=AftabSheikh92&style=flat-square&label=PROFILE_VIEWS&color=818CF8&abbreviated=true" alt="Profile Views" />
-</a>
-
-<br /><br />
-
-<!-- QUICK NAVIGATION -->
 <p align="center">
   <a href="#-flagship">Systems</a> &nbsp;·&nbsp;
   <a href="#-interactive-ops">Issue-Ops</a> &nbsp;·&nbsp;
@@ -74,6 +39,7 @@
   <a href="#-credentials">Credentials</a> &nbsp;·&nbsp;
   <a href="#-usage">Usage</a>
 </p>
+</details>
 
 </div>
 
@@ -417,6 +383,14 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [PR template](./.github/PULL_RE
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
     <img src="./assets/footer.svg" alt="" width="100%" />
   </picture>
+  <br />
+<!-- TELEMETRY BADGES -->
+<a href="https://github.com/AftabSheikh92?tab=repositories"><img src="https://img.shields.io/badge/Repos-4-111c2c?style=flat&labelColor=111c2c&color=204861" alt="Public Repositories" /></a>
+<a href="https://github.com/AftabSheikh92/AftabSheikh92/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/AftabSheikh92/AftabSheikh92/ci.yml?style=flat&label=Build&labelColor=111c2c&color=204861" alt="CI Status" /></a>
+<a href="https://github.com/AftabSheikh92/AftabSheikh92/commits/main"><img src="https://img.shields.io/github/last-commit/AftabSheikh92/AftabSheikh92?style=flat&label=Updated&labelColor=111c2c&color=204861" alt="Last Sync" /></a>
+<a href="./License"><img src="https://img.shields.io/badge/License-MIT-111c2c?style=flat&labelColor=111c2c&color=204861" alt="MIT License" /></a>
+<a href="https://github.com/AftabSheikh92"><img src="https://komarev.com/ghpvc/?username=AftabSheikh92&style=flat&label=Views&color=204861&abbreviated=true" alt="Profile Views" /></a>
+
   <br />
   <a href="#top"><strong>↑ BACK TO TOP</strong></a>
 </div>
