@@ -30,7 +30,6 @@
 <p align="center">
   <a href="#-flagship">Systems</a> &nbsp;·&nbsp;
   <a href="#-interactive-ops">Issue-Ops</a> &nbsp;·&nbsp;
-  <a href="#-overview">Architecture</a> &nbsp;·&nbsp;
   <a href="#-telemetry">Stats</a> &nbsp;·&nbsp;
   <a href="#-activity">Activity</a> &nbsp;·&nbsp;
   <a href="#-algorithms">DSA</a> &nbsp;·&nbsp;
@@ -119,35 +118,6 @@ Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions*
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://aftabsheikh92.github.io/AftabSheikh92/"><strong>[ Launch 3D Command Center ↗ ]</strong></a>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</picture>
-
-## <a id="-overview"></a>Autonomous System Architecture
-
-```mermaid
-flowchart LR
-    classDef obs fill:#0D1117,stroke:#38BDF8,stroke-width:1.4px,color:#F8FAFC
-    classDef cyn fill:#09090B,stroke:#22D3EE,stroke-width:1.4px,color:#F8FAFC
-    classDef vio fill:#0D1117,stroke:#818CF8,stroke-width:1.4px,color:#F8FAFC
-
-    subgraph SRC["Live Data Sources"]
-      GH["GitHub REST API"]:::obs
-      LC["LeetCode GraphQL\n(Optional Var)"]:::vio
-      CF["Codeforces REST\n(Optional Var)"]:::vio
-      WK["WakaTime 7d\n(Optional Secret)"]:::vio
-      IO["GitHub Issue-Ops\nPing / Guestbook"]:::cyn
-    end
-
-    SRC --> PY["scripts/update_readme.py\nZero-Dep Python 3 Stdlib"]:::cyn
-    PY --> JSON["data/stats.json\n+ docs/data/stats.json"]:::obs
-    JSON --> SVGs["assets/*-{dark,light}.svg\nStrict XML Validated"]:::obs
-    JSON --> MD["README.md\nAuto-Synced Blocks"]:::obs
-    JSON --> GL["docs/index.html\nThree.js + GLSL 3D HUD"]:::cyn
-```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
