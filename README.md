@@ -254,15 +254,17 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-algorithms"></a>06 // Multi-Platform DSA &amp; Competitive Programming
+## <a id="-algorithms"></a>06 // LeetCode Solutions by Difficulty
 
+<a href="https://github.com/AftabSheikh92/leetcode-solutions">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/leetcode-light.svg" />
-  <img src="./assets/leetcode.svg" alt="Multi-Platform Competitive Programming Telemetry" width="100%" />
+  <img src="./assets/leetcode.svg" alt="LeetCode solutions by difficulty: Easy, Medium and Hard" width="100%" />
 </picture>
+</a>
 
-<sub>Optional live sync: set Repository Variables <code>LEETCODE_USERNAME</code> and <code>CODEFORCES_HANDLE</code> (plus Secret <code>WAKATIME_API_KEY</code>) in GitHub Settings to enable live GraphQL/REST contest ratings, streaks, and 7-day coding hours.</sub>
+**Browse solutions** · [Easy](https://github.com/AftabSheikh92/leetcode-solutions#easy) · [Medium](https://github.com/AftabSheikh92/leetcode-solutions#medium) · [All solutions](https://github.com/AftabSheikh92/leetcode-solutions)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
