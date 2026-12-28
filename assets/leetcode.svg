@@ -8,7 +8,7 @@
   <rect x="8" y="8" width="1184" height="266" rx="16" fill="url(#dsa-bg-dark)" stroke="#1F2937" stroke-width="1.2"/>
   <line x1="842" y1="32" x2="842" y2="250" stroke="#1F2937" stroke-width="1" stroke-dasharray="3 5"/>
 
-  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#22D3EE">03 // MULTI-PLATFORM DSA &amp; CP TELEMETRY</text>
+  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#22D3EE">MULTI-PLATFORM DSA &amp; CP TELEMETRY</text>
   <text x="818" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">LEETCODE GRAPHQL LIVE · @Aftab92</text>
   <text x="40" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Indexed LeetCode &amp; GitHub DSA repository telemetry (zero fabrication, zero double-counting)</text>
 

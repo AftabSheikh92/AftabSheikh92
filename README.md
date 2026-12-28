@@ -83,7 +83,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-flagship"></a>01 // Flagship Systems — Visual Preview Grid
+## <a id="-flagship"></a>Flagship Systems — Visual Preview Grid
 
 <table>
   <tr>
@@ -136,7 +136,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-interactive-ops"></a>02 // Interactive Issue-Ops Terminal &amp; Guestbook
+## <a id="-interactive-ops"></a>Interactive Issue-Ops Terminal &amp; Guestbook
 
 Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions** sanitizes the input safely in Python (env vars only, strict allowlist, zero shell interpolation), updates `data/stats.json` &amp; `docs/data/stats.json`, regenerates the SVGs, posts a confirmation comment, and closes the issue automatically.
 
@@ -160,7 +160,7 @@ Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions*
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-overview"></a>03 // Autonomous System Architecture
+## <a id="-overview"></a>Autonomous System Architecture
 
 ```mermaid
 flowchart LR
@@ -189,7 +189,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-telemetry"></a>04 // Live Codebase Telemetry
+## <a id="-telemetry"></a>Live Codebase Telemetry
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/progress-dark.svg" />
@@ -240,7 +240,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-activity"></a>05 // 14-Day Commit Velocity &amp; Coding Activity
+## <a id="-activity"></a>14-Day Commit Velocity &amp; Coding Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
@@ -254,7 +254,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-algorithms"></a>06 // LeetCode Solutions by Difficulty
+## <a id="-algorithms"></a>LeetCode Solutions by Difficulty
 
 <a href="https://github.com/AftabSheikh92/leetcode-solutions">
 <picture>
@@ -274,7 +274,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-logs"></a>07 // Recent Cross-Repo Engineering Logs
+## <a id="-logs"></a>Recent Cross-Repo Engineering Logs
 
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
@@ -295,7 +295,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-stack"></a>08 // Tech Stack Matrix
+## <a id="-stack"></a>Tech Stack Matrix
 
 <div align="center">
 
@@ -313,7 +313,7 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-credentials"></a>09 // Credentials &amp; Certifications
+## <a id="-credentials"></a>Credentials &amp; Certifications
 
 Select a category to view the documents.
 
@@ -365,7 +365,7 @@ Select a category to view the documents.
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-usage"></a>10 // Directory Tree &amp; Local Usage
+## <a id="-usage"></a>Directory Tree &amp; Local Usage
 
 ```text
 AftabSheikh92/
@@ -405,7 +405,7 @@ python3 scripts/update_readme.py --validate-only
 python3 -m http.server 8080 --directory docs
 ```
 
-## <a id="-contributing"></a>11 // Contributing &amp; License
+## <a id="-contributing"></a>Contributing &amp; License
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [PR template](./.github/PULL_REQUEST_TEMPLATE.md). Released under the **[MIT License](./LICENSE)** &copy; 2026 Aftab Sheikh.
 

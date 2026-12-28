@@ -7,7 +7,7 @@
   </defs>
   <rect x="8" y="8" width="1184" height="210" rx="16" fill="url(#act-bg-dark)" stroke="#1F2937" stroke-width="1.2"/>
   <line x1="734" y1="28" x2="734" y2="198" stroke="#1F2937" stroke-width="1" stroke-dasharray="3 5"/>
-  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#34D399">04 // 14-DAY COMMIT VELOCITY</text>
+  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#34D399">14-DAY COMMIT VELOCITY</text>
   <text x="706" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#22D3EE">30 COMMITS</text>
   <text x="40" y="64" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Recent activity sampled across 5 flagship repositories</text>
   

@@ -771,13 +771,13 @@ def build_progress_svg(stats: dict[str, Any], theme: str) -> str:
   </defs>
   <rect x="8" y="8" width="1184" height="294" rx="16" fill="url(#card-grad-{theme})" stroke="{p['card_border']}" stroke-width="1.2"/>
   <line x1="724" y1="30" x2="724" y2="280" stroke="{p['card_border']}" stroke-width="1" stroke-dasharray="3 5"/>
-  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['blue']}">01 // LANGUAGE TELEMETRY</text>
+  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['blue']}">LANGUAGE TELEMETRY</text>
   <text x="696" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="{p['text_muted']}">EXCL. PROFILE REPO</text>
   <text x="40" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="{p['text_secondary']}">Byte-weighted source distribution across all {stats['project_repos']} engineering repositories</text>
   <rect x="40" y="82" width="656" height="12" rx="6" fill="{p['bar_track']}"/>
   <g clip-path="url(#stack-clip-{theme})">{"".join(seg_xml)}</g>
   {"".join(rows_xml)}
-  <text x="752" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['violet']}">02 // ACCOUNT METRICS</text>
+  <text x="752" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['violet']}">ACCOUNT METRICS</text>
   <text x="1160" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="{p['text_muted']}">LIVE API</text>
   <text x="752" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="{p['text_secondary']}">Verified GitHub REST snapshot · {esc(stats['latest_push'])}</text>
   {"".join(kpi_xml)}
@@ -851,7 +851,7 @@ def build_leetcode_svg(stats: dict[str, Any], theme: str) -> str:
   <rect x="8" y="8" width="1184" height="266" rx="16" fill="url(#dsa-bg-{theme})" stroke="{p['card_border']}" stroke-width="1.2"/>
   <line x1="842" y1="32" x2="842" y2="250" stroke="{p['card_border']}" stroke-width="1" stroke-dasharray="3 5"/>
 
-  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['cyan']}">03 // MULTI-PLATFORM DSA &amp; CP TELEMETRY</text>
+  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['cyan']}">MULTI-PLATFORM DSA &amp; CP TELEMETRY</text>
   <text x="818" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="{p['text_muted']}">{esc(source_label)}</text>
   <text x="40" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="{p['text_secondary']}">Indexed LeetCode &amp; GitHub DSA repository telemetry (zero fabrication, zero double-counting)</text>
 
@@ -953,7 +953,7 @@ def build_activity_svg(stats: dict[str, Any], theme: str) -> str:
   </defs>
   <rect x="8" y="8" width="1184" height="210" rx="16" fill="url(#act-bg-{theme})" stroke="{p['card_border']}" stroke-width="1.2"/>
   <line x1="734" y1="28" x2="734" y2="198" stroke="{p['card_border']}" stroke-width="1" stroke-dasharray="3 5"/>
-  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['emerald']}">04 // 14-DAY COMMIT VELOCITY</text>
+  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="{p['emerald']}">14-DAY COMMIT VELOCITY</text>
   <text x="706" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="{p['cyan']}">{total_14d} COMMITS</text>
   <text x="40" y="64" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="{p['text_secondary']}">Recent activity sampled across {len(LOG_REPOS)} flagship repositories</text>
   {"".join(bars_xml)}
