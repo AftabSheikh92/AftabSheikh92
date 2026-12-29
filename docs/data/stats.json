@@ -1,42 +1,52 @@
 {
   "username": "AftabSheikh92",
   "name": "Aftab Sheikh",
-  "followers": 2,
-  "following": 5,
-  "public_repos_total": 6,
-  "project_repos": 4,
-  "total_stars": 0,
+  "followers": 3,
+  "following": 6,
+  "public_repos_total": 7,
+  "project_repos": 5,
+  "total_stars": 1,
   "total_forks": 0,
-  "total_commits": 23,
-  "total_code_bytes": 113580,
-  "latest_push": "2026-12-28",
+  "total_commits": 26,
+  "total_code_bytes": 130954,
+  "latest_push": "2026-12-29",
   "created_at": "2026-12",
   "pages_url": "https://AftabSheikh92.github.io/AftabSheikh92/",
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 51402,
-      "pct": 45.26
+      "pct": 39.25
     },
     {
       "name": "HTML",
       "bytes": 40628,
-      "pct": 35.77
+      "pct": 31.02
+    },
+    {
+      "name": "Swift",
+      "bytes": 16815,
+      "pct": 12.84
     },
     {
       "name": "CSS",
       "bytes": 16385,
-      "pct": 14.43
+      "pct": 12.51
     },
     {
       "name": "C++",
-      "bytes": 3027,
-      "pct": 2.67
+      "bytes": 3216,
+      "pct": 2.46
     },
     {
       "name": "Python",
       "bytes": 2138,
-      "pct": 1.88
+      "pct": 1.63
+    },
+    {
+      "name": "Shell",
+      "bytes": 370,
+      "pct": 0.28
     }
   ],
   "dsa": {
@@ -49,20 +59,20 @@
     },
     "sources": {
       "leetcode-solutions": {
-        "total": 6,
+        "total": 7,
         "languages": {
-          "C++": 6,
+          "C++": 7,
           "Python": 0,
           "Java": 0
         }
       }
     },
     "dsa100_languages": {
-      "C++": 6,
+      "C++": 7,
       "Python": 0,
       "Java": 0
     },
-    "dsa100_folders": 6
+    "dsa100_folders": 7
   },
   "platforms": {
     "leetcode": {
@@ -92,10 +102,6 @@
     }
   },
   "commit_velocity_14d": [
-    {
-      "date": "2026-12-15",
-      "commits": 0
-    },
     {
       "date": "2026-12-16",
       "commits": 0
@@ -138,7 +144,7 @@
     },
     {
       "date": "2026-12-26",
-      "commits": 11
+      "commits": 10
     },
     {
       "date": "2026-12-27",
@@ -146,23 +152,27 @@
     },
     {
       "date": "2026-12-28",
-      "commits": 3
+      "commits": 4
+    },
+    {
+      "date": "2026-12-29",
+      "commits": 0
     }
   ],
   "recent_logs": [
+    {
+      "repo": "leetcode-solutions",
+      "sha": "61bd0b8",
+      "date": "2026-12-28",
+      "message": "Sync accepted LeetCode solutions",
+      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/61bd0b845f248f01589e8c7ec50d7d93cc38e908"
+    },
     {
       "repo": "leetcode-solutions",
       "sha": "88291bd",
       "date": "2026-12-28",
       "message": "Sync accepted LeetCode solutions",
       "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/88291bd2273c6fdb985989ad492a1bc70248988f"
-    },
-    {
-      "repo": "leetcode-solutions",
-      "sha": "f47562e",
-      "date": "2026-12-28",
-      "message": "Merge pull request #1 from AftabSheikh92/fix/reverse-integer-index",
-      "url": "https://github.com/AftabSheikh92/leetcode-solutions/commit/f47562eaf221676c6ab3422a95ee6eec09816659"
     },
     {
       "repo": "adhunt-india",
@@ -221,14 +231,25 @@
   },
   "repositories": [
     {
+      "name": "wifi-speed",
+      "description": "Lightweight native macOS menu bar app to show live internet download and upload speeds",
+      "url": "https://github.com/AftabSheikh92/wifi-speed",
+      "primary_language": "Swift",
+      "stars": 1,
+      "forks": 0,
+      "commits": 2,
+      "size_kb": 161,
+      "pushed_at": "2026-12-29"
+    },
+    {
       "name": "leetcode-solutions",
       "description": "My accepted LeetCode solutions, organized by difficulty, problem number and language",
       "url": "https://github.com/AftabSheikh92/leetcode-solutions",
       "primary_language": "C++",
       "stars": 0,
       "forks": 0,
-      "commits": 13,
-      "size_kb": 16,
+      "commits": 14,
+      "size_kb": 17,
       "pushed_at": "2026-12-28"
     },
     {
