@@ -21,6 +21,9 @@
 <br />
 
 <!-- Profile links -->
+<a href="https://aftabsheikh92.github.io/welcome/">
+  <img src="https://img.shields.io/badge/🎙️_AI_VOICE_WELCOME_EXPERIENCE_%E2%86%97-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=09090B&color=06B6D4" alt="Launch Interactive AI Voice Welcome Experience" />
+</a><br /><br />
 <a href="https://aftabsheikh92.github.io/AftabSheikh92/"><img src="./assets/nav/hud.svg" width="32%" alt="3D Dashboard" /></a><a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=telemetry_ping.md"><img src="./assets/nav/ping.svg" width="32%" alt="Send ping" /></a><a href="https://github.com/AftabSheikh92/AftabSheikh92/issues/new?template=guestbook_sign.md"><img src="./assets/nav/guest.svg" width="32%" alt="Guestbook" /></a><br />
 <a href="https://aftabsheikh92.github.io/"><img src="./assets/nav/portfolio.svg" width="32%" alt="Portfolio" /></a><a href="https://aftabsheikh92.github.io/Aftab-Sheikh-CV.pdf"><img src="./assets/nav/cv.svg" width="32%" alt="Résumé" /></a><a href="https://www.linkedin.com/in/aftab-sheikh-15408535b/"><img src="./assets/nav/linkedin.svg" width="32%" alt="LinkedIn" /></a>
 
