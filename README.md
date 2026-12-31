@@ -214,15 +214,17 @@ Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions*
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-29`):** `5` project repositories · `27` total commits · `131.2 KB` across `7` languages · `9` unique DSA problems (`7` Easy / `2` Medium / `0` Hard / `0` CF Basic)
+> **Verified Snapshot (`2026-12-31`):** `7` project repositories · `55` total commits · `269.9 KB` across `7` languages · `9` unique DSA problems (`7` Easy / `2` Medium / `0` Hard / `0` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`wifi-speed`](https://github.com/AftabSheikh92/wifi-speed) | `Swift` | 2 | 1 | 0 | `2026-12-29` |
-| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `C++` | 15 | 0 | 0 | `2026-12-29` |
-| [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | `JavaScript` | 6 | 0 | 0 | `2026-12-26` |
-| [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | `HTML` | 3 | 0 | 0 | `2026-12-25` |
-| [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | `HTML` | 1 | 0 | 0 | `2026-12-25` |
+| [`wifi-speed`](https://github.com/AftabSheikh92/wifi-speed) | `Swift` | 5 | 1 | 0 | `2026-12-31` |
+| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `C++` | 23 | 0 | 0 | `2026-12-31` |
+| [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | `JavaScript` | 9 | 0 | 0 | `2026-12-31` |
+| [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | `HTML` | 6 | 0 | 0 | `2026-12-31` |
+| [`github-readme-automation`](https://github.com/AftabSheikh92/github-readme-automation) | `Python` | 4 | 0 | 0 | `2026-12-31` |
+| [`welcome`](https://github.com/AftabSheikh92/welcome) | `JavaScript` | 4 | 0 | 0 | `2026-12-31` |
+| [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | `HTML` | 4 | 0 | 0 | `2026-12-31` |
 <!-- STATS:END -->
 
 </details>
@@ -279,14 +281,14 @@ The chart counts each solved problem once. The repository keeps the latest accep
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
 | :---: | :--- | :---: | :--- |
-| `2026-12-29` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`595f2c8`](https://github.com/AftabSheikh92/leetcode-solutions/commit/595f2c8db239fbd3ddcf98083b4118ad405dc9df) | Sync accepted LeetCode solutions |
-| `2026-12-28` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`61bd0b8`](https://github.com/AftabSheikh92/leetcode-solutions/commit/61bd0b845f248f01589e8c7ec50d7d93cc38e908) | Sync accepted LeetCode solutions |
-| `2026-12-26` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`0639163`](https://github.com/AftabSheikh92/adhunt-india/commit/0639163e04893b4bf357b2770765202ae0bc6c4d) | Create SECURITY.md for security policy |
-| `2026-12-26` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`28fbdd7`](https://github.com/AftabSheikh92/adhunt-india/commit/28fbdd738fd22490374cd90cf0201e7df7b9ac36) | Include the SerpApi search worker, database schema, local preview and tests |
-| `2026-12-26` | [`claude-code-templates`](https://github.com/AftabSheikh92/claude-code-templates) | [`cb08c02`](https://github.com/AftabSheikh92/claude-code-templates/commit/cb08c023d4c199525594e5953866ed242fe9a165) | chore: Update components and trending data |
-| `2026-12-25` | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | [`19be88c`](https://github.com/AftabSheikh92/sanu-ai-pendant/commit/19be88c448d2299d2d36cd9c0fe02432405c01da) | Delete CNAME |
-| `2026-12-25` | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | [`9f8c822`](https://github.com/AftabSheikh92/sanu-ai-pendant/commit/9f8c8228450c4aa7347660fb3774a96dcc51f532) | Create CNAME |
-| `2026-12-25` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`e13241c`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e13241c2d0add285bf695fc39ba34b24a64a7808) | Publish Aftab Sheikh’s project portfolio and CV |
+| `2026-12-31` | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | [`0bf60bf`](https://github.com/AftabSheikh92/sanu-ai-pendant/commit/0bf60bf88ae88a6ad9ca074c8ee902e5c28815b1) | docs: refresh GitDiagram |
+| `2026-12-31` | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | [`c7672aa`](https://github.com/AftabSheikh92/sanu-ai-pendant/commit/c7672aa678d658b4f4b56e3b99035b39be46fde5) | ci: refresh GitDiagram on code pushes |
+| `2026-12-31` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`427ea9c`](https://github.com/AftabSheikh92/adhunt-india/commit/427ea9cf114f80560485c6787148c7b1d425bcf7) | docs: refresh GitDiagram |
+| `2026-12-31` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`eaadf2e`](https://github.com/AftabSheikh92/adhunt-india/commit/eaadf2e66b77b8d42788a452b734a26538cc07c8) | ci: refresh GitDiagram on code pushes |
+| `2026-12-31` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`de4b248`](https://github.com/AftabSheikh92/leetcode-solutions/commit/de4b248bd92274808388aaa157aabd7cfd2aaedc) | docs: refresh GitDiagram |
+| `2026-12-31` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`3fe8a29`](https://github.com/AftabSheikh92/leetcode-solutions/commit/3fe8a29f7d645bcbb5ff2a4ef15f7ebf6b487c79) | Merge pull request #2 from AftabSheikh92/fix/preserve-readme-layout |
+| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`bf6e4ae`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/bf6e4ae402cdbca1d7318f712f42c6d038820e71) | docs: refresh GitDiagram |
+| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`e1fd9b8`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e1fd9b86088d2920f8153c8e3f97b4fc1e740dab) | ci: refresh GitDiagram on code pushes |
 <!-- LOGS:END -->
 
 <picture>
