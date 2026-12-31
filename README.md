@@ -216,7 +216,7 @@ Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions*
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-31`):** `7` project repositories · `55` total commits · `269.9 KB` across `7` languages · `9` unique DSA problems (`7` Easy / `2` Medium / `0` Hard / `0` CF Basic)
+> **Verified Snapshot (`2026-12-31`):** `7` project repositories · `55` total commits · `269.9 KB` across `7` languages · `10` unique DSA problems (`7` Easy / `3` Medium / `0` Hard / `0` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |

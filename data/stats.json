@@ -50,10 +50,10 @@
     }
   ],
   "dsa": {
-    "unique_total": 9,
+    "unique_total": 10,
     "difficulty": {
       "easy": 7,
-      "medium": 2,
+      "medium": 3,
       "hard": 0,
       "basic": 0
     },
@@ -79,12 +79,12 @@
       "configured": true,
       "handle": "Aftab92",
       "status": "LIVE",
-      "total_solved": 9,
+      "total_solved": 10,
       "easy": 7,
-      "medium": 2,
+      "medium": 3,
       "hard": 0,
-      "streak": 7,
-      "active_days": 9,
+      "streak": 8,
+      "active_days": 10,
       "ranking": 5000001,
       "contest_rating": null,
       "contest_attended": 0
