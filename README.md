@@ -63,28 +63,31 @@ end
 
 subgraph group_telemetry_generation["Telemetry generation"]
   node_telemetry_collector_and_readme_generator["Telemetry collector and README generator<br/>[update_readme.py]"]
+  node_cached_statistics[("Cached statistics")]
 end
 
 subgraph group_issue_ops["Issue-Ops"]
-  node_issue_handler_and_interaction_updater["Issue handler and interaction updater"]
-  node_telemetry_stats_file[("Telemetry stats file")]
+  node_issue_submission_handler["Issue submission handler"]
+  node_interaction_statistics[("Interaction statistics")]
 end
 
 node_profile_visitor(("Profile visitor"))
 node_github_issues_and_actions{{"GitHub Issues and Actions"}}
-node_github_public_apis{{"GitHub public APIs"}}
+node_github_and_leetcode_apis{{"GitHub and LeetCode APIs"}}
 
-node_profile_visitor -->|"browses profile"| node_profile_and_3d_telemetry_page
-node_profile_visitor -->|"opens labeled issues"| node_github_issues_and_actions
-node_github_issues_and_actions -->|"runs handler"| node_issue_handler_and_interaction_updater
-node_issue_handler_and_interaction_updater -->|"reads and updates interactions"| node_telemetry_stats_file
-node_telemetry_collector_and_readme_generator -->|"fetches profile data"| node_github_public_apis
-node_telemetry_collector_and_readme_generator -->|"writes telemetry stats"| node_telemetry_stats_file
-node_telemetry_collector_and_readme_generator -->|"supplies profile content"| node_profile_and_3d_telemetry_page
+node_profile_visitor -->|"explores profile"| node_profile_and_3d_telemetry_page
+node_profile_visitor -->|"opens interaction issue"| node_github_issues_and_actions
+node_profile_and_3d_telemetry_page -->|"reads telemetry data"| node_cached_statistics
+node_github_issues_and_actions -->|"runs issue handler"| node_issue_submission_handler
+node_issue_submission_handler -->|"updates interaction statistics"| node_interaction_statistics
+node_issue_submission_handler -->|"reads statistics"| node_cached_statistics
+node_telemetry_collector_and_readme_generator -->|"fetches profile telemetry"| node_github_and_leetcode_apis
+node_telemetry_collector_and_readme_generator -->|"writes generated statistics"| node_cached_statistics
+node_telemetry_collector_and_readme_generator -->|"updates profile artifacts"| node_profile_and_3d_telemetry_page
 
 click node_profile_and_3d_telemetry_page "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/docs/index.html"
 click node_telemetry_collector_and_readme_generator "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/update_readme.py"
-click node_issue_handler_and_interaction_updater "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
+click node_issue_submission_handler "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
 
 classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
 classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
@@ -94,13 +97,13 @@ classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
 classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
 classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
 class node_profile_and_3d_telemetry_page toneBlue
-class node_telemetry_collector_and_readme_generator toneAmber
-class node_issue_handler_and_interaction_updater,node_telemetry_stats_file,node_github_public_apis toneMint
+class node_telemetry_collector_and_readme_generator,node_cached_statistics toneAmber
+class node_issue_submission_handler,node_interaction_statistics,node_github_and_leetcode_apis toneMint
 class node_profile_visitor,node_github_issues_and_actions toneIndigo
 ```
 
 [Open in GitDiagram](https://gitdiagram.com/AftabSheikh92/AftabSheikh92)
-<!-- GitDiagram source 34184f2f123deb9c3782577f5c48332234dfd39f9f76ef2e604d78370c45c047 -->
+<!-- GitDiagram source a861753f80eec90ef075db625bdee4a3fcb755e5acc2933d8a7af246bea73040 -->
 <!-- GITDIAGRAM:END -->
 
 ## <a id="-flagship"></a>Flagship Systems — Visual Preview Grid
