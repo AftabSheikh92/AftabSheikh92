@@ -63,32 +63,28 @@ end
 
 subgraph group_telemetry_generation["Telemetry generation"]
   node_telemetry_collector_and_readme_generator["Telemetry collector and README generator<br/>[update_readme.py]"]
-  node_github_apis{{"GitHub APIs"}}
-  node_leetcode_graphql_api{{"LeetCode GraphQL API"}}
-  node_stats_json[("Stats JSON")]
-  node_readme_and_generated_assets["README and generated assets"]
 end
 
-subgraph group_issue_operations["Issue operations"]
-  node_visitor(("Visitor"))
-  node_github_issue{{"GitHub Issue"}}
-  node_issue_input_sanitizer["Issue input sanitizer"]
-  node_interaction_stats[("Interaction stats")]
+subgraph group_issue_ops["Issue-Ops"]
+  node_issue_handler_and_interaction_updater["Issue handler and interaction updater"]
+  node_telemetry_stats_file[("Telemetry stats file")]
 end
 
-node_visitor -->|"views profile"| node_profile_and_3d_telemetry_page
-node_visitor -->|"opens labeled issue"| node_github_issue
-node_profile_and_3d_telemetry_page -->|"links to Issue-Ops triggers"| node_github_issue
-node_telemetry_collector_and_readme_generator -->|"fetches repository data"| node_github_apis
-node_telemetry_collector_and_readme_generator -->|"fetches coding stats"| node_leetcode_graphql_api
-node_telemetry_collector_and_readme_generator -->|"reads stats"| node_stats_json
-node_telemetry_collector_and_readme_generator -->|"regenerates profile outputs"| node_readme_and_generated_assets
-node_github_issue -->|"starts issue workflow"| node_issue_input_sanitizer
-node_issue_input_sanitizer -->|"reads and updates interaction stats"| node_interaction_stats
+node_profile_visitor(("Profile visitor"))
+node_github_issues_and_actions{{"GitHub Issues and Actions"}}
+node_github_public_apis{{"GitHub public APIs"}}
+
+node_profile_visitor -->|"browses profile"| node_profile_and_3d_telemetry_page
+node_profile_visitor -->|"opens labeled issues"| node_github_issues_and_actions
+node_github_issues_and_actions -->|"runs handler"| node_issue_handler_and_interaction_updater
+node_issue_handler_and_interaction_updater -->|"reads and updates interactions"| node_telemetry_stats_file
+node_telemetry_collector_and_readme_generator -->|"fetches profile data"| node_github_public_apis
+node_telemetry_collector_and_readme_generator -->|"writes telemetry stats"| node_telemetry_stats_file
+node_telemetry_collector_and_readme_generator -->|"supplies profile content"| node_profile_and_3d_telemetry_page
 
 click node_profile_and_3d_telemetry_page "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/docs/index.html"
 click node_telemetry_collector_and_readme_generator "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/update_readme.py"
-click node_issue_input_sanitizer "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
+click node_issue_handler_and_interaction_updater "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
 
 classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
 classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
@@ -98,12 +94,13 @@ classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
 classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
 classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
 class node_profile_and_3d_telemetry_page toneBlue
-class node_telemetry_collector_and_readme_generator,node_github_apis,node_leetcode_graphql_api,node_stats_json,node_readme_and_generated_assets toneAmber
-class node_visitor,node_github_issue,node_issue_input_sanitizer,node_interaction_stats toneMint
+class node_telemetry_collector_and_readme_generator toneAmber
+class node_issue_handler_and_interaction_updater,node_telemetry_stats_file,node_github_public_apis toneMint
+class node_profile_visitor,node_github_issues_and_actions toneIndigo
 ```
 
 [Open in GitDiagram](https://gitdiagram.com/AftabSheikh92/AftabSheikh92)
-<!-- GitDiagram source eea47205095459b3a0f9fb7725fc9312c9283e1f1b684508b1215e302f8fa08b -->
+<!-- GitDiagram source 34184f2f123deb9c3782577f5c48332234dfd39f9f76ef2e604d78370c45c047 -->
 <!-- GITDIAGRAM:END -->
 
 ## <a id="-flagship"></a>Flagship Systems — Visual Preview Grid
