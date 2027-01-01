@@ -14,37 +14,37 @@
 
   <g transform="translate(154, 164)">
     <circle r="68" fill="none" stroke="#E2E8F0" stroke-width="12"/>
-    <circle r="68" fill="none" stroke="#059669" stroke-width="12" stroke-dasharray="299.08 427.26" stroke-dashoffset="0" transform="rotate(-90)"/>
-    <circle r="68" fill="none" stroke="#D97706" stroke-width="12" stroke-dasharray="128.18 427.26" stroke-dashoffset="-299.08" transform="rotate(-90)"/>
-    <circle r="68" fill="none" stroke="#E11D48" stroke-width="12" stroke-dasharray="0.00 427.26" stroke-dashoffset="-427.26" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#059669" stroke-width="12" stroke-dasharray="271.89 427.26" stroke-dashoffset="0" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#D97706" stroke-width="12" stroke-dasharray="116.52 427.26" stroke-dashoffset="-271.89" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#E11D48" stroke-width="12" stroke-dasharray="38.84 427.26" stroke-dashoffset="-388.42" transform="rotate(-90)"/>
     <circle r="68" fill="none" stroke="#0284C7" stroke-width="12" stroke-dasharray="0.00 427.26" stroke-dashoffset="-427.26" transform="rotate(-90)"/>
-    <text y="-2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A">10</text>
+    <text y="-2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A">11</text>
     <text y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#64748B">UNIQUE SOLVED</text>
   </g>
   
     <g transform="translate(300, 98)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#059669">EASY</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#E2E8F0"/>
-      <rect x="92" y="2" width="231.0" height="9" rx="4.5" fill="#059669">
-        <animate attributeName="width" from="0" to="231.0" dur="0.85s" begin="0.00s" fill="freeze"/>
+      <rect x="92" y="2" width="210.0" height="9" rx="4.5" fill="#059669">
+        <animate attributeName="width" from="0" to="210.0" dur="0.85s" begin="0.00s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">7 <tspan font-weight="400" fill="#64748B">(70%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">7 <tspan font-weight="400" fill="#64748B">(64%)</tspan></text>
     </g>
     <g transform="translate(300, 134)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#D97706">MEDIUM</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#E2E8F0"/>
-      <rect x="92" y="2" width="99.0" height="9" rx="4.5" fill="#D97706">
-        <animate attributeName="width" from="0" to="99.0" dur="0.85s" begin="0.10s" fill="freeze"/>
+      <rect x="92" y="2" width="90.0" height="9" rx="4.5" fill="#D97706">
+        <animate attributeName="width" from="0" to="90.0" dur="0.85s" begin="0.10s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">3 <tspan font-weight="400" fill="#64748B">(30%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">3 <tspan font-weight="400" fill="#64748B">(27%)</tspan></text>
     </g>
     <g transform="translate(300, 170)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#E11D48">HARD</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#E2E8F0"/>
-      <rect x="92" y="2" width="0.0" height="9" rx="4.5" fill="#E11D48">
-        <animate attributeName="width" from="0" to="0.0" dur="0.85s" begin="0.20s" fill="freeze"/>
+      <rect x="92" y="2" width="30.0" height="9" rx="4.5" fill="#E11D48">
+        <animate attributeName="width" from="0" to="30.0" dur="0.85s" begin="0.20s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">0 <tspan font-weight="400" fill="#64748B">(0%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">1 <tspan font-weight="400" fill="#64748B">(9%)</tspan></text>
     </g>
     <g transform="translate(300, 206)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#0284C7">CF BASIC</text>
@@ -62,7 +62,7 @@
     <rect width="294" height="58" rx="10" fill="#F1F5F9" stroke="#059669" stroke-width="1"/>
     <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#D97706">LEETCODE GRAPHQL</text>
     <text x="278" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#059669">LIVE</text>
-    <text x="16" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">STREAK 8d</text>
+    <text x="16" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">STREAK 9d</text>
   </g>
 
   <g transform="translate(870, 162)">
