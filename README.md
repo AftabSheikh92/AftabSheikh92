@@ -213,17 +213,17 @@ Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions*
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-31`):** `7` project repositories · `55` total commits · `269.9 KB` across `7` languages · `10` unique DSA problems (`7` Easy / `3` Medium / `0` Hard / `0` CF Basic)
+> **Verified Snapshot (`2027-01-01`):** `7` project repositories · `58` total commits · `316.5 KB` across `7` languages · `10` unique DSA problems (`7` Easy / `3` Medium / `0` Hard / `0` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [`wifi-speed`](https://github.com/AftabSheikh92/wifi-speed) | `Swift` | 5 | 1 | 0 | `2026-12-31` |
-| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `C++` | 23 | 0 | 0 | `2026-12-31` |
+| [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | `Python` | 23 | 0 | 0 | `2026-12-31` |
 | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | `JavaScript` | 9 | 0 | 0 | `2026-12-31` |
+| [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | `HTML` | 7 | 0 | 0 | `2026-12-31` |
 | [`sanu-ai-pendant`](https://github.com/AftabSheikh92/sanu-ai-pendant) | `HTML` | 6 | 0 | 0 | `2026-12-31` |
 | [`github-readme-automation`](https://github.com/AftabSheikh92/github-readme-automation) | `Python` | 4 | 0 | 0 | `2026-12-31` |
 | [`welcome`](https://github.com/AftabSheikh92/welcome) | `JavaScript` | 4 | 0 | 0 | `2026-12-31` |
-| [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | `HTML` | 4 | 0 | 0 | `2026-12-31` |
 <!-- STATS:END -->
 
 </details>
@@ -286,8 +286,8 @@ The chart counts each solved problem once. The repository keeps the latest accep
 | `2026-12-31` | [`adhunt-india`](https://github.com/AftabSheikh92/adhunt-india) | [`eaadf2e`](https://github.com/AftabSheikh92/adhunt-india/commit/eaadf2e66b77b8d42788a452b734a26538cc07c8) | ci: refresh GitDiagram on code pushes |
 | `2026-12-31` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`de4b248`](https://github.com/AftabSheikh92/leetcode-solutions/commit/de4b248bd92274808388aaa157aabd7cfd2aaedc) | docs: refresh GitDiagram |
 | `2026-12-31` | [`leetcode-solutions`](https://github.com/AftabSheikh92/leetcode-solutions) | [`3fe8a29`](https://github.com/AftabSheikh92/leetcode-solutions/commit/3fe8a29f7d645bcbb5ff2a4ef15f7ebf6b487c79) | Merge pull request #2 from AftabSheikh92/fix/preserve-readme-layout |
-| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`bf6e4ae`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/bf6e4ae402cdbca1d7318f712f42c6d038820e71) | docs: refresh GitDiagram |
-| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`e1fd9b8`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e1fd9b86088d2920f8153c8e3f97b4fc1e740dab) | ci: refresh GitDiagram on code pushes |
+| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`e04c130`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e04c1307da74a52e7217d9bf90ea96ea0df2b507) | docs: refresh GitDiagram |
+| `2026-12-31` | [`aftabsheikh92.github.io`](https://github.com/AftabSheikh92/aftabsheikh92.github.io) | [`8b06ad3`](https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/8b06ad3e2a617e9c8717a13a3d798576a5dea756) | Merge pull request #1 from AftabSheikh92/feat/futuristic-portfolio |
 <!-- LOGS:END -->
 
 <picture>

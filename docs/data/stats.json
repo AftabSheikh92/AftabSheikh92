@@ -2,51 +2,51 @@
   "username": "AftabSheikh92",
   "name": "Aftab Sheikh",
   "followers": 5,
-  "following": 6,
-  "public_repos_total": 16,
+  "following": 7,
+  "public_repos_total": 17,
   "project_repos": 7,
   "total_stars": 1,
   "total_forks": 0,
-  "total_commits": 55,
-  "total_code_bytes": 269868,
-  "latest_push": "2026-12-31",
+  "total_commits": 58,
+  "total_code_bytes": 316464,
+  "latest_push": "2027-01-01",
   "created_at": "2026-12",
   "pages_url": "https://AftabSheikh92.github.io/AftabSheikh92/",
   "languages": [
     {
-      "name": "JavaScript",
-      "bytes": 88864,
-      "pct": 32.93
+      "name": "HTML",
+      "bytes": 103826,
+      "pct": 32.81
     },
     {
-      "name": "HTML",
-      "bytes": 63475,
-      "pct": 23.52
+      "name": "JavaScript",
+      "bytes": 88864,
+      "pct": 28.08
     },
     {
       "name": "Python",
-      "bytes": 51732,
-      "pct": 19.17
+      "bytes": 57977,
+      "pct": 18.32
     },
     {
       "name": "CSS",
       "bytes": 44101,
-      "pct": 16.34
+      "pct": 13.94
     },
     {
       "name": "Swift",
       "bytes": 16815,
-      "pct": 6.23
+      "pct": 5.31
     },
     {
       "name": "C++",
       "bytes": 4511,
-      "pct": 1.67
+      "pct": 1.43
     },
     {
       "name": "Shell",
       "bytes": 370,
-      "pct": 0.14
+      "pct": 0.12
     }
   ],
   "dsa": {
@@ -103,10 +103,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-18",
-      "commits": 0
-    },
-    {
       "date": "2026-12-19",
       "commits": 0
     },
@@ -156,7 +152,11 @@
     },
     {
       "date": "2026-12-31",
-      "commits": 17
+      "commits": 20
+    },
+    {
+      "date": "2027-01-01",
+      "commits": 0
     }
   ],
   "recent_logs": [
@@ -204,17 +204,17 @@
     },
     {
       "repo": "aftabsheikh92.github.io",
-      "sha": "bf6e4ae",
+      "sha": "e04c130",
       "date": "2026-12-31",
       "message": "docs: refresh GitDiagram",
-      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/bf6e4ae402cdbca1d7318f712f42c6d038820e71"
+      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e04c1307da74a52e7217d9bf90ea96ea0df2b507"
     },
     {
       "repo": "aftabsheikh92.github.io",
-      "sha": "e1fd9b8",
+      "sha": "8b06ad3",
       "date": "2026-12-31",
-      "message": "ci: refresh GitDiagram on code pushes",
-      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/e1fd9b86088d2920f8153c8e3f97b4fc1e740dab"
+      "message": "Merge pull request #1 from AftabSheikh92/feat/futuristic-portfolio",
+      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io/commit/8b06ad3e2a617e9c8717a13a3d798576a5dea756"
     }
   ],
   "interactions": {
@@ -245,11 +245,11 @@
       "name": "leetcode-solutions",
       "description": "My accepted LeetCode solutions, organized by difficulty, problem number and language",
       "url": "https://github.com/AftabSheikh92/leetcode-solutions",
-      "primary_language": "C++",
+      "primary_language": "Python",
       "stars": 0,
       "forks": 0,
       "commits": 23,
-      "size_kb": 29,
+      "size_kb": 36,
       "pushed_at": "2026-12-31"
     },
     {
@@ -261,6 +261,17 @@
       "forks": 0,
       "commits": 9,
       "size_kb": 54,
+      "pushed_at": "2026-12-31"
+    },
+    {
+      "name": "aftabsheikh92.github.io",
+      "description": "Aftab Sheikh | Portfolio and CV",
+      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io",
+      "primary_language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "size_kb": 1923,
       "pushed_at": "2026-12-31"
     },
     {
@@ -294,17 +305,6 @@
       "forks": 0,
       "commits": 4,
       "size_kb": 36,
-      "pushed_at": "2026-12-31"
-    },
-    {
-      "name": "aftabsheikh92.github.io",
-      "description": "Aftab Sheikh | Portfolio and CV",
-      "url": "https://github.com/AftabSheikh92/aftabsheikh92.github.io",
-      "primary_language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "commits": 4,
-      "size_kb": 1907,
       "pushed_at": "2026-12-31"
     }
   ]
