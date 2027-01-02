@@ -63,33 +63,29 @@ subgraph group_profile_experience["Profile experience"]
 end
 
 subgraph group_telemetry_generation["Telemetry generation"]
-  node_telemetry_collector_and_readme_generator["Telemetry collector and README generator<br/>[update_readme.py]"]
+  node_readme_and_telemetry_generator["README and telemetry generator<br/>[update_readme.py]"]
   node_github_api{{"GitHub API"}}
-  node_leetcode_graphql_api{{"LeetCode GraphQL API"}}
+  node_leetcode_api{{"LeetCode API"}}
   node_stats_json[("stats.json")]
 end
 
 subgraph group_issue_ops["Issue-Ops"]
-  node_github_issue_trigger{{"GitHub Issue trigger"}}
-  node_github_actions{{"GitHub Actions"}}
-  node_issue_ops_handler["Issue-Ops handler"]
+  node_issue_interaction_handler["Issue interaction handler"]
+  node_github_issue{{"GitHub Issue"}}
 end
 
-node_profile_visitor -->|"explores profile"| node_d_telemetry_page
-node_profile_visitor -->|"opens labeled Issue"| node_github_issue_trigger
-node_d_telemetry_page -->|"opens Issue-Ops trigger"| node_github_issue_trigger
-node_d_telemetry_page -->|"reads telemetry data"| node_stats_json
-node_github_issue_trigger -->|"triggers workflow"| node_github_actions
-node_github_actions -->|"runs handler"| node_issue_ops_handler
-node_issue_ops_handler -->|"reads and updates interactions"| node_stats_json
-node_telemetry_collector_and_readme_generator -->|"fetches repository stats"| node_github_api
-node_telemetry_collector_and_readme_generator -->|"fetches coding stats"| node_leetcode_graphql_api
-node_telemetry_collector_and_readme_generator -->|"reads and writes telemetry data"| node_stats_json
-node_telemetry_collector_and_readme_generator -->|"publishes generated profile content"| node_d_telemetry_page
+node_profile_visitor -->|"views telemetry"| node_d_telemetry_page
+node_profile_visitor -->|"starts ping or guestbook"| node_github_issue
+node_d_telemetry_page -->|"reads telemetry stats"| node_stats_json
+node_readme_and_telemetry_generator -->|"fetches repository data"| node_github_api
+node_readme_and_telemetry_generator -->|"fetches coding stats"| node_leetcode_api
+node_readme_and_telemetry_generator -->|"reads and writes telemetry"| node_stats_json
+node_github_issue -->|"sends labeled issue"| node_issue_interaction_handler
+node_issue_interaction_handler -->|"updates interactions"| node_stats_json
 
 click node_d_telemetry_page "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/docs/index.html"
-click node_telemetry_collector_and_readme_generator "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/update_readme.py"
-click node_issue_ops_handler "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
+click node_readme_and_telemetry_generator "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/update_readme.py"
+click node_issue_interaction_handler "https://github.com/AftabSheikh92/AftabSheikh92/blob/main/scripts/handle_issue_ops.py"
 
 classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
 classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
@@ -99,12 +95,12 @@ classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
 classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
 classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
 class node_profile_visitor,node_d_telemetry_page toneBlue
-class node_telemetry_collector_and_readme_generator,node_github_api,node_leetcode_graphql_api,node_stats_json toneAmber
-class node_github_issue_trigger,node_github_actions,node_issue_ops_handler toneMint
+class node_readme_and_telemetry_generator,node_github_api,node_leetcode_api,node_stats_json toneAmber
+class node_issue_interaction_handler,node_github_issue toneMint
 ```
 
 [Open in GitDiagram](https://gitdiagram.com/AftabSheikh92/AftabSheikh92)
-<!-- GitDiagram source f4bde6c67176b49e85b32a463c29cf42e9dfc345a43af2b2d6d128c3a1846e62 -->
+<!-- GitDiagram source a486fbd993ea906221327dccd558d0b2cbcf748e44f3176fe6d3b7c94614f131 -->
 <!-- GITDIAGRAM:END -->
 
 ## <a id="-flagship"></a>Flagship Systems — Visual Preview Grid
